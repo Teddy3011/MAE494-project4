@@ -298,3 +298,5 @@ def build(data, out, model):
         raise ValueError("unfilled placeholder in site template")
     (ROOT / "docs" / "index.html").write_text(page, encoding="utf-8")
     (ROOT / "docs" / ".nojekyll").write_text("")
+    from src import markdown
+    markdown.write()  # REPORT.md, the same report as Markdown
